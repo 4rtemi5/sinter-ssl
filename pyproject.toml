@@ -1,0 +1,71 @@
+# Copyright (C) 2026 Raphael Pisoni
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Commercial licensing available: https://www.pisoni.ai
+
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sinter-ssl"
+version = "1.0.0"
+description = "Sinter-SSL: Teacher-Free Self-Supervised Visual Representation Learning via Euclidean Grain Compression"
+readme = "README.md"
+license = "AGPL-3.0-or-later"
+license-files = ["LICENSE"]
+authors = [{ name = "Raphael Pisoni" }]
+requires-python = ">=3.13"
+dependencies = [
+    "datasets>=5.0.0",
+    "dm-pix>=0.4.5",
+    "flax>=0.12.7",
+    "huggingface-hub>=1.21.0",
+    "jax[cuda13]>=0.10.0",
+    "matplotlib>=3.11.0",
+    "numpy>=2.5.0",
+    "optax>=0.2.8",
+    "pillow>=11.0.0",
+    "safetensors>=0.5.0",
+    "scipy>=1.15.0",
+    "simple-parsing>=0.1.8",
+    "tensorflow-cpu>=2.21.0",
+    "tqdm>=4.68.3",
+    "trackio>=0.44.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.0",
+    "ruff>=0.9.0",
+]
+
+[project.urls]
+Homepage = "https://pisoni.ai/posts/sinter-ssl/"
+Paper = "https://pisoni.ai/Sinter-SSL.pdf"
+Repository = "https://github.com/4rtemi5/sinter-ssl"
+Weights = "https://huggingface.co/4rtemi5/sinter-ssl"
+
+[project.scripts]
+sinter-train = "main_ssl:main"
+sinter-eval = "main_eval:main"
+
+[tool.setuptools]
+py-modules = ["main_ssl", "main_eval"]
+
+[tool.setuptools.packages.find]
+include = ["src*", "configs*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+
+[tool.pyright]
+extraPaths = ["."]
+executionEnvironments = [{ root = "." }]

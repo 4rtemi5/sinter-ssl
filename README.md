@@ -1,6 +1,7 @@
 # Sinter-SSL: Teacher-Free Self-Supervised Visual Representation Learning via Euclidean Grain Compression
 
 [![Paper PDF](https://img.shields.io/badge/Paper-PDF-b31b1b.svg)](https://pisoni.ai/Sinter-SSL.pdf)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25292695.svg)](https://doi.org/10.5281/zenodo.25292695)
 [![Blog Post](https://img.shields.io/badge/Blog-pisoni.ai%2Fposts%2Fsinter--ssl-2563eb.svg)](https://pisoni.ai/posts/sinter-ssl/)
 [![Hugging Face Weights](https://img.shields.io/badge/Weights-Hugging%20Face-ffd21e.svg)](https://huggingface.co/4rtemi5/sinter-ssl)
 [![Python 3.13+](https://img.shields.io/badge/Python-3.13+-3776ab.svg)](https://www.python.org/)
@@ -9,7 +10,7 @@
 
 Official JAX/Flax implementation of **Sinter-SSL**, by **Raphael Pisoni**.
 
-- **Paper:** [pisoni.ai/Sinter-SSL.pdf](https://pisoni.ai/Sinter-SSL.pdf)
+- **Paper:** [pisoni.ai/Sinter-SSL.pdf](https://pisoni.ai/Sinter-SSL.pdf) ([DOI: 10.5281/zenodo.25292695](https://doi.org/10.5281/zenodo.25292695))
 - **Companion Blog Post:** [pisoni.ai/posts/sinter-ssl](https://pisoni.ai/posts/sinter-ssl/)
 - **Pretrained Weights (ImageNet-1k ViT-S/16):** [huggingface.co/4rtemi5/sinter-ssl](https://huggingface.co/4rtemi5/sinter-ssl)
 
@@ -300,6 +301,7 @@ If you find Sinter-SSL useful in your research, please cite:
   author       = {Raphael Pisoni},
   title        = {Sinter-SSL: Teacher-Free Self-Supervised Visual Representation Learning via Euclidean Grain Compression},
   year         = {2026},
+  doi          = {10.5281/zenodo.25292695},
   howpublished = {\url{https://pisoni.ai/Sinter-SSL.pdf}},
   note         = {Blog post: \url{https://pisoni.ai/posts/sinter-ssl/}, Code: \url{https://github.com/4rtemi5/sinter-ssl}, Weights: \url{https://huggingface.co/4rtemi5/sinter-ssl}}
 }

@@ -42,6 +42,7 @@ dev = [
 [project.urls]
 Homepage = "https://pisoni.ai/posts/sinter-ssl/"
 Paper = "https://pisoni.ai/Sinter-SSL.pdf"
+DOI = "https://doi.org/10.5281/zenodo.25292695"
 Repository = "https://github.com/4rtemi5/sinter-ssl"
 Weights = "https://huggingface.co/4rtemi5/sinter-ssl"
 
